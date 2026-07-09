@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Nugraha - Portofolio</title>
+  <!-- Google Fonts for Playful Neo-Brutalist Look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Grid Decor -->
+  <div class="grid-overlay"></div>
+
+  <!-- App Container -->
+  <div class="app-container">
+    
+    <!-- Profile Card Sidebar (Left on Desktop, Top on Mobile) -->
+    <aside class="profile-card">
+      <div class="theme-toggle-container">
+        <button id="theme-toggle" class="brutal-btn mini-btn" title="Toggle Tema">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+
+      <div class="avatar-container">
+        <img src="orang ganteng.png" alt="Aditya Nugraha" class="profile-avatar" onerror="this.src='https://api.dicebear.com/7.x/pixel-art/svg?seed=aditya'">
+        <div class="badge-online">ONLINE</div>
+      </div>
+
+      <div class="profile-info">
+        <h1 class="profile-name">Aditya Nugraha <i class="fa-solid fa-circle-check verify-badge" title="Verified Developer"></i></h1>
+        <p class="profile-tagline">Android & Web Developer</p>
+        <p class="profile-bio">
+          Web & Mobile Developer. Berpengalaman membangun aplikasi native Android (Kotlin & Jetpack Compose) dan web full-stack (PHP/Laravel). Magang di Earth Petshop.
+        </p>
+      </div>
+
+      <!-- Creator Stats -->
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-val" id="total-projects-count">5+</span>
+          <span class="stat-lbl">Proyek</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-val">3+</span>
+          <span class="stat-lbl">Tahun Belajar</span>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="social-links">
+        <a href="https://github.com/adtyngraha" target="_blank" class="brutal-btn social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/adtyngraha/" target="_blank" class="brutal-btn social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/aditya-nugraha-968428307/" target="_blank" class="brutal-btn social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+
+      <footer class="sidebar-footer">
+        <p>Saweria Theme Portfolio</p>
+        <p class="version">v3.0.0</p>
+      </footer>
+    </aside>
+
+    <!-- Main Content Tabs Container -->
+    <main class="main-content">
+      
+      <!-- Tab Navigation Menu -->
+      <nav class="tab-navigation">
+        <button class="tab-btn active" data-tab="tentang">
+          <i class="fa-solid fa-user nav-icon"></i> Tentang Saya
+        </button>
+        <button class="tab-btn" data-tab="portofolio">
+          <i class="fa-solid fa-rocket nav-icon"></i> Portofolio
+        </button>
+        <button class="tab-btn" data-tab="riwayat">
+          <i class="fa-solid fa-graduation-cap nav-icon"></i> Pendidikan & Magang
+        </button>
+        <button class="tab-btn" data-tab="buku-tamu">
+          <i class="fa-solid fa-book nav-icon"></i> Buku Tamu
+        </button>
+      </nav>
+
+      <!-- TAB CONTENT: TENTANG SAYA (Default) -->
+      <section id="tab-tentang" class="tab-content active">
+        <div class="tab-header">
+          <h2>Tentang Aditya Nugraha</h2>
+          <p>Mengenal lebih dekat perjalanan saya di bidang rekayasa perangkat lunak.</p>
+        </div>
+
+        <div class="brutal-card about-card">
+          <h3 class="card-title"><i class="fa-solid fa-address-card"></i> Profil Singkat</h3>
+          <p>
+            Halo! Saya <strong>Aditya Nugraha</strong>, seorang mahasiswa IT dan developer yang antusias mengembangkan aplikasi mobile native Android menggunakan Kotlin serta web backend berbasis PHP/Laravel. Saya menyukai tantangan dalam merancang antarmuka pengguna yang interaktif dan bersih (UI/UX) serta memikirkan arsitektur database di belakang layar.
+          </p>
+          <p style="margin-top: 1rem;">
+            Saya memiliki pengalaman magang di Earth Petshop, di mana saya memimpin pengembangan aplikasi absensi karyawan berbasis mobile native menggunakan Kotlin dan Jetpack Compose. Selain itu, saya aktif mempelajari arsitektur RESTful API, integrasi database relasional, serta sistem pendukung keputusan (SPK).
+          </p>
+        </div>
+
+        <div class="skills-section-grid" style="margin-top: 25px;">
+          <!-- Tech Badges -->
+          <div class="brutal-card">
+            <h3 class="card-title"><i class="fa-solid fa-screwdriver-wrench"></i> Teknologi yang Dikuasai</h3>
+            <div class="badge-gallery">
+              <span class="tech-badge-item"><i class="fa-brands fa-android text-android"></i> Android Native</span>
+              <span class="tech-badge-item"><i class="fa-solid fa-code text-kotlin"></i> Kotlin SDK</span>
+              <span class="tech-badge-item"><i class="fa-solid fa-layer-group text-compose"></i> Jetpack Compose</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-java text-java"></i> Java (Android)</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-laravel text-laravel"></i> Laravel Backend</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-php text-php"></i> PHP / OOP</span>
+              <span class="tech-badge-item"><i class="fa-solid fa-database text-mysql"></i> MySQL Database</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-html5 text-html"></i> HTML5 & CSS3</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-js text-js"></i> JavaScript ES6</span>
+              <span class="tech-badge-item"><i class="fa-brands fa-git-alt text-git"></i> Git Version Control</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB CONTENT: PORTOFOLIO -->
+      <section id="tab-portofolio" class="tab-content">
+        <div class="tab-header">
+          <h2>Proyek & Portofolio</h2>
+          <p>Daftar aplikasi dan sistem yang telah saya kembangkan, disinkronisasikan dari profil GitHub saya.</p>
+        </div>
+
+        <!-- Project Grid Section -->
+        <div class="projects-grid">
+          
+          <!-- Project 1: AksesAsisten -->
+          <div class="brutal-card project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=500&auto=format&fit=crop&q=60" alt="AksesAsisten" class="project-img">
+              <span class="project-type">Android App</span>
+            </div>
+            <div class="project-body">
+              <h4 class="project-name">AksesAsisten</h4>
+              <p class="project-summary">
+                Aplikasi mobile native Android berbasis Java sebagai asisten cerdas aksesibilitas untuk membantu pengguna dalam navigasi dan kontrol perangkat.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Android SDK</span>
+                <span class="tech-tag">Accessibility API</span>
+              </div>
+              <a href="https://github.com/adtyngraha/AksesAsisten" target="_blank" class="brutal-btn card-btn mini-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+
+          <!-- Project 2: Kotlin Absensi -->
+          <div class="brutal-card project-card">
+            <div class="project-img-wrapper">
+              <img src="absensi_app.png" alt="Absensi Mobile" class="project-img">
+              <span class="project-type">Mobile App</span>
+            </div>
+            <div class="project-body">
+              <h4 class="project-name">Android Absensi Karyawan (Earth Petshop)</h4>
+              <p class="project-summary">
+                Aplikasi absensi native Android berfitur lengkap untuk Karyawan & Admin. Mendukung validasi radius GPS, upload foto selfie, rekap bulanan, dan ekspor data excel.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Jetpack Compose</span>
+                <span class="tech-tag">MVVM</span>
+                <span class="tech-tag">Ktor API</span>
+              </div>
+              <span class="brutal-btn card-btn mini-btn disabled-btn" style="background-color: #e5e5e5; cursor: default; box-shadow: none;">Proyek Magang</span>
+            </div>
+          </div>
+
+          <!-- Project 3: Reservasi Hotel -->
+          <div class="brutal-card project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&auto=format&fit=crop&q=60" alt="Reservasi Hotel" class="project-img">
+              <span class="project-type">Web Application</span>
+            </div>
+            <div class="project-body">
+              <h4 class="project-name">Reservasi Hotel Web</h4>
+              <p class="project-summary">
+                Aplikasi web sistem pemesanan kamar hotel berbasis Laravel. Pengguna dapat memilih tipe kamar, bertransaksi, dan admin dapat mengelola pesanan.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Laravel (PHP)</span>
+                <span class="tech-tag">Blade Templates</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <a href="https://github.com/adtyngraha/reservasi-hotel" target="_blank" class="brutal-btn card-btn mini-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+
+          <!-- Project 5: Project KARIR -->
+          <div class="brutal-card project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=500&auto=format&fit=crop&q=60" alt="Project Karir" class="project-img">
+              <span class="project-type">Java App</span>
+            </div>
+            <div class="project-body">
+              <h4 class="project-name">Project KARIR</h4>
+              <p class="project-summary">
+                Aplikasi manajemen karir dan rekomendasi lowongan pekerjaan berbasis Java, dirancang untuk melacak kualifikasi karir bagi para pencari kerja.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Java SE</span>
+                <span class="tech-tag">Swing GUI</span>
+                <span class="tech-tag">MySQL JDBC</span>
+              </div>
+              <a href="https://github.com/adtyngraha/Project---KARIR" target="_blank" class="brutal-btn card-btn mini-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+
+          <!-- Project 6: Web Absensi SMPN 87 -->
+          <div class="brutal-card project-card">
+            <div class="project-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500&auto=format&fit=crop&q=60" alt="Absensi Sekolah" class="project-img">
+              <span class="project-type">Web Application</span>
+            </div>
+            <div class="project-body">
+              <h4 class="project-name">Web Absensi Murid SMPN 87 Jakarta</h4>
+              <p class="project-summary">
+                Website sistem absensi murid terintegrasi untuk mempermudah guru SMPN 87 Jakarta dalam rekap kehadiran harian siswa secara digital.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <span class="brutal-btn card-btn mini-btn disabled-btn" style="background-color: #e5e5e5; cursor: default; box-shadow: none;">Proyek Pengabdian</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TAB CONTENT: PENDIDIKAN & MAGANG -->
+      <section id="tab-riwayat" class="tab-content">
+        <div class="tab-header">
+          <h2>Pendidikan & Magang</h2>
+          <p>Jalur akademis dan pengalaman magang profesional saya dalam pengembangan perangkat lunak.</p>
+        </div>
+
+        <div class="brutal-card" style="margin-bottom: 25px;">
+          <h3 class="card-title"><i class="fa-solid fa-graduation-cap text-yellow"></i> Riwayat Pendidikan</h3>
+          <ul class="timeline-list">
+            <li>
+              <div class="timeline-time">2023 - Sekarang</div>
+              <div class="timeline-body">
+                <strong>Teknik Informatika / IT</strong>
+                <p>Mempelajari dasar pemrograman (C++/Java), struktur data, rekayasa perangkat lunak, pemrograman web, dan basis data SQL.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="brutal-card">
+          <h3 class="card-title"><i class="fa-solid fa-briefcase text-orange"></i> Pengalaman Magang & Pengabdian</h3>
+          <ul class="timeline-list">
+            <li>
+              <div class="timeline-time">2026</div>
+              <div class="timeline-body">
+                <strong>Earth Petshop — Android Developer Magang</strong>
+                <p>Mengembangkan aplikasi absensi karyawan native Android terintegrasi dengan validasi radius lokasi GPS dan verifikasi foto selfie untuk mempermudah pencatatan kehadiran karyawan.</p>
+              </div>
+            </li>
+            <li>
+              <div class="timeline-time">2024</div>
+              <div class="timeline-body">
+                <strong>SMPN 87 Jakarta — Web Developer (Pengabdian Kepada Masyarakat)</strong>
+                <p>Mengembangkan website absensi murid digital untuk mempermudah pencatatan kehadiran harian oleh guru, meminimalkan penggunaan kertas, serta mempercepat proses pelaporan.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TAB CONTENT: BUKU TAMU (Guestbook) -->
+      <section id="tab-buku-tamu" class="tab-content">
+        <div class="tab-header">
+          <h2>Buku Tamu Portofolio (Guestbook)</h2>
+          <p>Tinggalkan pesan sapaan hangat atau saran Anda! Mengadopsi visual alert ala Saweria lengkap dengan efek suara chiptune dan pembacaan Text-to-Speech (TTS). 😉</p>
+        </div>
+
+        <form id="guestbook-form" class="brutal-card">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="guest-name" class="form-label">Nama Anda</label>
+              <input type="text" id="guest-name" placeholder="Orang Baik / Anonim" required>
+            </div>
+            <div class="form-group">
+              <label for="guest-email" class="form-label">Email (Tidak dipublikasikan)</label>
+              <input type="email" id="guest-email" placeholder="email@contoh.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guest-message" class="form-label">Pesan / Saran Anda (Akan dibacakan TTS! 📣)</label>
+            <textarea id="guest-message" rows="3" placeholder="Portofolionya keren banget bang! Sukses terus ya." required></textarea>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 15px;">
+            <div style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+              <input type="checkbox" id="share-media-check" style="width: 18px; height: 18px; cursor: pointer;">
+              <label for="share-media-check" class="form-label" style="margin: 0; cursor: pointer;">Bagikan Media YouTube (Simulasi Putar Video di Layar)</label>
+            </div>
+            <div id="media-input-container" style="display: none; margin-top: 10px;">
+              <label for="tip-youtube" class="form-label">Link/ID Video YouTube</label>
+              <input type="text" id="tip-youtube" placeholder="https://www.youtube.com/watch?v=dQw4w9WgXcQ atau ID video">
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="brutal-btn submit-btn">
+            <i class="fa-solid fa-paper-plane"></i> Kirim Pesan Buku Tamu
+          </button>
+        </form>
+
+        <h3 class="section-title" style="margin-top: 30px;"><i class="fa-solid fa-comments"></i> Dinding Pesan Pengunjung</h3>
+        <div class="recent-tips-list" id="guestbook-list">
+          <!-- Dynamically loaded from LocalStorage -->
+          <p class="empty-guestbook" style="font-style: italic; text-align: center; color: #555; padding: 20px;">Belum ada pesan. Jadilah yang pertama menulis pesan di buku tamu!</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- GUESTBOOK SUCCESS POPUP (SIMULATED SAWERIA ALERT) -->
+  <div class="stream-overlay-container" id="stream-overlay">
+    <div class="overlay-card" id="overlay-card">
+      <div class="overlay-gif-wrapper">
+        <div class="mascot-avatar">
+          <div class="mascot-ears"></div>
+          <div class="mascot-face">
+            <div class="mascot-eyes"></div>
+            <div class="mascot-blush"></div>
+            <div class="mascot-mouth"></div>
+          </div>
+        </div>
+        <div class="confetti-sparkles"></div>
+      </div>
+      <div class="overlay-text-content">
+        <div class="overlay-heading">
+          <span class="overlay-sender" id="overlay-sender-name">Pengunjung</span>
+          <span class="overlay-action">meninggalkan pesan</span>
+        </div>
+        <div class="overlay-message" id="overlay-message-text">
+          "Pesan buku tamu"
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Speech/Audio Helper Banner (Required for User Interaction activation) -->
+  <div class="audio-initializer-banner" id="audio-banner">
+    <p><i class="fa-solid fa-volume-high"></i> Aktifkan suara untuk mendapatkan efek alert *TTS* & chiptune ala Saweria saat mengirim pesan!</p>
+    <button class="brutal-btn mini-btn" id="btn-enable-audio">Aktifkan Suara</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
